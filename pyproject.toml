@@ -1,7 +1,7 @@
 [project]
-name = "adrianarmendarizky-inventory-agent-loop"
+name = "inventory-assistant-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "A chat assistant for a coffee-shop supply store, built on a FastAPI inventory API and a hand-coded AI agent loop."
 authors = [
     { name = "AdrianArmendarizKY", email = "adrianarmendarizky@gmail.com" }
 ]
@@ -13,10 +13,3 @@ dependencies = [
     "requests>=2.34.2",
     "uvicorn>=0.52.1",
 ]
-
-[project.scripts]
-adrianarmendarizky-inventory-agent-loop = "adrianarmendarizky_inventory_agent_loop:main"
-
-[build-system]
-requires = ["uv_build>=0.12.1,<0.13.0"]
-build-backend = "uv_build"

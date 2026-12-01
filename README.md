@@ -11,11 +11,13 @@ Full design decisions and rationale are in [`SPEC.md`](./SPEC.md).
 
 ## Setup
 
-This project uses [`uv`](https://docs.astral.sh/uv/) for dependencies. From the project root:
+This project uses [`uv`](https://docs.astral.sh/uv/) to manage Python packages, so [install uv](https://docs.astral.sh/uv/getting-started/installation/) first. Then, from the project root:
 
 ```bash
-uv add fastapi uvicorn openai python-dotenv requests
+uv sync
 ```
+
+This installs every package listed in `pyproject.toml` (Python 3.12 or newer).
 
 Create a `.env` file at the project root with your Groq API key (see `.env.example` for the expected format):
 
@@ -80,8 +82,6 @@ Interactive API docs are available at `http://localhost:8000/docs` while the API
 | `conversation_log.csv` | Full event log of every conversation, created automatically |
 | `SPEC.md` | Design spec and decisions made before/during the build |
 | `.env.example` | Template showing which environment variable(s) are required |
-
-`main.py`, `server.py`, and `src/` are leftover scaffolding from the starter template / `uv init` and aren't used by this project.
 
 ## Verifying it worked
 
